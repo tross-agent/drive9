@@ -31,6 +31,8 @@ from dataclasses import dataclass
 from typing import Any
 
 
+import utils.transport
+import utils.session
 DEFAULT_BASE_URL = "http://127.0.0.1:9009"
 PART_SIZE = 8 * 1024 * 1024
 
